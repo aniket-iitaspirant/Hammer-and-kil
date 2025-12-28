@@ -1,0 +1,178 @@
+.div1{
+    height: 1000px;
+    width: 100%;
+    background-color: rgb(233 233 230 / 92%);   
+}
+
+.div2{
+    height: 73px;
+    width: 551px;
+    background-color: #8B4513;
+    rotate: 125deg;
+    position: absolute;
+    margin-top: 467px;
+    margin-left: 174px;
+    border-radius: 12px;
+}
+
+.div3{
+    height: 200px;
+    width: 507px;
+    background-color: gray;
+    border-radius: 12px;
+    position: absolute;
+    margin-top: 183px;
+    margin-left: 345px;
+    rotate: 34deg;
+}
+
+.div4{
+    height: 200px;
+    width: 60%;
+    background-color: #8B4513;
+    position: absolute;
+    margin-top: 52%;
+    margin-left: 267px;
+}
+
+.div5{
+    height: 8px;
+    width: 181px;
+    background-color: #592703;
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 12px;
+}
+
+
+.div6{
+    height: 8px;
+    width: 348px;
+    background-color: #592703;
+    position: absolute;
+    margin-top: 48px;
+    margin-left: 257px;
+    border-radius: 12px;
+}
+
+.div7{
+    height: 8px;
+    width: 105px;
+    background-color: #592703;
+    position: absolute;
+    margin-top: 39px;
+    margin-left: 772px;
+    border-radius: 12px;
+}
+
+.div8{
+    height: 8px;
+    width: 433px;
+    background-color: #592703;
+    position: absolute;
+    margin-top: 117px;
+    margin-left: 43px;
+    border-radius: 12px;
+}
+
+.div9{
+    height: 8px;
+    width: 268px;
+    background-color: #592703;
+    position: absolute;
+    margin-top: 141px;
+    margin-left: 538px;
+    border-radius: 12px;
+}
+
+.div10{
+    height: 60px;
+    width: 60px;
+    border-radius: 372px;
+    background-color: gray;
+    position: absolute;
+    margin-left: 55%;
+    margin-top: 35%;
+}
+
+.div11{
+    height: 188px;
+    background-color: gray;
+    width: 1%;
+    margin-left: 858px;
+    margin-top: 38%;
+    position: absolute;
+}
+
+.div12{
+	width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 37px solid gray;
+    position: absolute;
+    margin-top: 188px;
+    margin-left: -5px;
+}
+
+.div13{
+    height: 16px;
+    width: 5px;
+    background-color: yellow;
+    position: absolute;
+    margin-top: -300%;
+    margin-left: -27px;
+    rotate: -10deg;
+}
+
+
+.div14{
+    height: 16px;
+    width: 5px;
+    background-color: yellow;
+    position: absolute;
+    margin-top: -300%;
+    margin-left: 40px;
+    rotate: 10deg;
+}
+
+.div15{
+    height: 16px;
+    width: 16px;
+    background-color: yellow;
+    position: absolute;
+    margin-top: -300%;
+    margin-left: 67px;
+    border-radius: 360px;
+}
+
+.div16{
+    height: 16px;
+    width: 16px;
+    background-color: yellow;
+    position: absolute;
+    margin-top: -300%;
+    margin-left: -65px;
+    border-radius: 360px;
+}
+
+.div17{
+    height: 16px;
+    width: 16px;
+    background-color: yellow;
+    position: absolute;
+    margin-top: -74px;
+    margin-left: 44px;
+    border-radius: 360px;
+}
+
+.div18{
+    height: 16px;
+    width: 16px;
+    background-color: yellow;
+    position: absolute;
+    margin-top: -492%;
+    margin-left: -44px;
+    border-radius: 360px;
+}
